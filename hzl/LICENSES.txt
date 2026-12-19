@@ -1,0 +1,32 @@
+손글씨 인식 (hzl/) — 저작권과 이용 조건
+=====================================
+
+이 폴더의 파일은 단어장 본문(index.html)과 따로 떨어진 부품이며, 웹 워커(worker.js) 안에서만 돌아갑니다.
+파일마다 이용 조건이 다릅니다. 이 폴더를 다시 배포할 때에는 아래 고지와 조건 전문 파일을 함께 두어야 합니다.
+
+1) hanzilookup.min.js — 인식 엔진
+   HanziLookupJS (Gábor L Ugray 의 저장소 gugray/HanziLookupJS). Jordan Kiang 의 HanziLookup 에서 갈라져 나온 것.
+   조건: GNU General Public License v3 (전문: COPYING-GPL-3.0.txt)
+   원본 소스(줄이지 않은 코드): https://github.com/gugray/HanziLookupJS  (가져온 판: commit b21124f, library/src/)
+   이 파일은 원본 저장소의 dist/hanzilookup.min.js 를 고치지 않고 그대로 실은 것입니다.
+
+2) worker.js — 엔진을 불러 쓰는 워커 (이 단어장에서 새로 쓴 파일)
+   조건: GNU General Public License v3 또는 그 이후 판 (전문: COPYING-GPL-3.0.txt). 소스는 이 파일 자체입니다.
+
+3) orig.json — 획 자료 (HanziLookup 원본 자료)
+   Jordan Kiang 의 HanziLookup 원본 자료. 조건: GNU General Public License v3 (전문: COPYING-GPL-3.0.txt)
+   원본: https://github.com/gugray/HanziLookupJS  dist/orig.json (고치지 않음)
+
+4) mmah.json — 획 자료 (Make Me a Hanzi 에서 만든 것)
+   Make Me a Hanzi (https://github.com/skishore/makemeahanzi) 의 획 중심선 자료를 HanziLookupJS 쪽에서 변환한 파일.
+   바탕 글꼴: Arphic PL KaitiM GB, Arphic PL UKai (Arphic Technology Co., Ltd.) — Make Me a Hanzi 의 graphics.txt 를 거쳐 온 것.
+   조건: Arphic Public License (전문: LICENSE-APL.txt)
+   원본: https://github.com/gugray/HanziLookupJS  dist/mmah.json (고치지 않음)
+
+5) kvg.json, kana.json — 획 자료 (KanjiVG 에서 만든 것; 이 단어장에서 변환)
+   KanjiVG, Copyright (C) 2009/2010/2011 Ulrich Apel. http://kanjivg.tagaini.net  https://github.com/KanjiVG/kanjivg
+   조건: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0) https://creativecommons.org/licenses/by-sa/3.0/
+   바뀐 점: KanjiVG 의 획 SVG(2026-11-28 판, commit 9b39713)에서 획마다 점을 뽑아 HanziLookupJS 의 획 분석기로
+   방향·길이·위치만 남긴 인식용 자료로 바꿨습니다(build/hzl_kvg.js). 이 두 파일도 CC BY-SA 3.0 으로 배포합니다.
+
+보증 없음: 위 소프트웨어와 자료는 있는 그대로 제공되며, 각 조건 전문에 적힌 대로 어떤 보증도 없습니다.

@@ -1,0 +1,141 @@
+﻿한국 한자 단어장(kr/*.json)에 들어 있는 자료의 출처와 라이선스
+Sources and licenses of the data in kr/*.json
+
+1. 한국어문회 전국한자능력검정시험 배정한자 (급수·훈음·부수·획수)
+   rycont/hanja-grade-dataset (https://github.com/rycont/hanja-grade-dataset) — 한국어문회 배정한자 XLS 변환본.
+   원자료 저작권은 사단법인 한국어문회에 있습니다. 저장소에 별도 라이선스 파일이 없습니다.
+
+2. 국립국어원 「한국어 학습용 어휘 목록」(2003) — 한자어 목록. https://www.korean.go.kr/
+
+3. Unicode Han Database (Unihan) — 교육용·인명용 표시, KS X 1001/1002, 한국 한자음, 일본 자형
+------------------------------------------------------------------------
+UNICODE LICENSE V3
+
+COPYRIGHT AND PERMISSION NOTICE
+
+Copyright © 1991-2026 Unicode, Inc.
+
+NOTICE TO USER: Carefully read the following legal agreement. BY
+DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of data files and any associated documentation (the "Data Files") or
+software and any associated documentation (the "Software") to deal in the
+Data Files or Software without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, and/or sell
+copies of the Data Files or Software, and to permit persons to whom the
+Data Files or Software are furnished to do so, provided that either (a)
+this copyright and permission notice appear with all copies of the Data
+Files or Software, or (b) this copyright and permission notice appear in
+associated Documentation.
+
+THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+THIRD PARTY RIGHTS.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+FILES OR SOFTWARE.
+
+Except as contained in this notice, the name of a copyright holder shall
+not be used in advertising or otherwise to promote the sale, use or other
+dealings in these Data Files or Software without prior written
+authorization of the copyright holder.
+------------------------------------------------------------------------
+
+4. 대법원 인명용 한자 조회 수집본 — rutopio/Korean-Name-Hanja-Charset (https://github.com/rutopio/Korean-Name-Hanja-Charset)
+------------------------------------------------------------------------
+Copyright (c) 2024 ChingRu (rutopio@github)
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+------------------------------------------------------------------------
+
+5. libhangul 한자 사전 (data/hanja/hanja.txt) — 어문회 배정 밖 글자의 훈음. https://github.com/libhangul/libhangul
+------------------------------------------------------------------------
+Copyright (c) 2005,2006 Choe Hwanjin
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of the author nor the names of its contributors
+   may be used to endorse or promote products derived from this software
+   without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+------------------------------------------------------------------------
+
+6. 사자성어 (kr/idioms.json) — 뜻풀이·비슷한 말·반대말·참고 어휘
+   국립국어원 「표준국어대사전」 (https://stdict.korean.go.kr/)
+   크리에이티브 커먼즈 저작자표시-동일조건변경허락 2.0 대한민국 (CC BY-SA 2.0 KR)
+   https://creativecommons.org/licenses/by-sa/2.0/kr/
+   사용한 자료: 2023년 6월 내보내기 자료의 공개 사본 (Hugging Face: hac541309/stdict_kor).
+   용례는 싣지 않았습니다. 바꾼 점: 뜻풀이의 표기(위첨자 번호, 꺾쇠, 뜻 번호)를 화면에 맞게 고쳤고,
+   ‘X하다’의 어근인 표제어(예: 간단명료)에는 ‘X하다’ 표제어의 뜻풀이를 실었으며,
+   비슷한 말·반대말·참고 어휘는 목록으로 다시 나눴습니다. 비표준어 표시(‘→ X’)만 있는 표제어는 뺐습니다.
+
+7. 사자성어 후보 일부와 뜻풀이 6개 — 한국어 위키낱말사전 「분류:한국어 한자성어」
+   https://ko.wiktionary.org/wiki/분류:한국어_한자성어
+   크리에이티브 커먼즈 저작자표시-동일조건변경허락 4.0 (CC BY-SA 4.0)
+   https://creativecommons.org/licenses/by-sa/4.0/
+   위키낱말사전 기여자들의 저작물입니다.
+
+   kr/idioms.json 은 위 두 자료를 가공한 2차 저작물이므로 CC BY-SA 4.0 으로 배포합니다
+   (CC BY-SA 2.0 KR 자료의 변경물을 이후 버전으로 배포하는 것은 그 라이선스가 허용합니다).
+   어느 표제어를 사자성어로 볼지, 얼마나 자주 쓰는지(필드 t: 1 자주 쓰는, 2 알아 둘 만한, 3 드문)는
+   AI 분류기 두 개와 판정용 AI 하나가 정한 것이며 사람의 검수는 없습니다.
+   급수(필드 l)는 한국어문회 배정한자표에서, 중국어 대응(z)은 HSK 3.0 단어장 자료에서,
+   일본어 대응(j)은 이 페이지 일본어 단어장 자료에서 붙였습니다.
+------------------------------------------------------------------------
+
+8. 일본·중국 대응 칸 (필드 jl, jk, jr, zs)
+   jl(JLPT 한자 레벨)·jk(漢検 급)·jr(일본 음훈)는 ja/LICENSES.txt 의 자료(KANJIDIC2 CC BY-SA 4.0,
+   Jonathan Waller JLPT 목록 CC BY, 「常用漢字表」, 漢検 級別漢字表)에서, zs(간체·병음)는 HSK 3.0 한자표와 Unihan에서 붙였습니다.
+   KANJIDIC2 자료를 담고 있으므로 kr/hanja.json 은 CC BY-SA 4.0 으로 배포합니다.
+------------------------------------------------------------------------
+
+9. 보충 뜻 (필드 sm)
+   훈(한국어 뜻)이 없는 글자에 붙인 짧은 한국어 뜻입니다. Unicode Han Database(Unihan)의 kDefinition 과
+   KANJIDIC2 의 영어 뜻(meaning)을 AI가 한국어로 옮기고 다른 AI가 검수했습니다(2026-12-18). 사람의 검수는 없습니다.
+   전통 훈(새김)이 아니며 화면에 ‘보충’이라고 따로 표시합니다. 원자료에 뜻풀이가 없는 글자는 비워 두었습니다.
+   Unihan: Unicode License V3. KANJIDIC2: © Electronic Dictionary Research and Development Group (EDRDG), CC BY-SA 4.0.
+   KANJIDIC2 를 옮긴 2차 저작물을 포함하므로 이 필드는 CC BY-SA 4.0 으로 배포합니다.

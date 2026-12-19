@@ -1,0 +1,48 @@
+영어 단어장(English Words·Grammar) 자료와 라이선스
+================================================
+
+1. 단어 항목과 문법 단원
+   표제어 선정, 뜻, 언어 뼈대 포인트, 품사 파생 세트, 짝꿍 표현, 예문과 해석, 미니 퀴즈, 문법 단원(뼈대 잡기)은
+   모두 AI(Anthropic Claude)가 새로 쓰고 다른 AI 검수자가 다시 확인한 것입니다. 사람 전문가의 감수는 거치지 않았습니다.
+   시험 기출 문제나 시중 교재의 문장을 옮기지 않았습니다. 틀린 곳이 있을 수 있습니다.
+
+2. 발음 기호(IPA)
+   CMU Pronouncing Dictionary(cmudict)의 미국 영어 발음(ARPAbet)을 IPA 로 바꾼 것입니다.
+   cmudict 에 없는 낱말만 AI 가 쓴 표기를 두었습니다(개수는 화면의 도움말 ‘자료와 출처’에 있습니다).
+
+   CMUdict -- Copyright (C) 1993-2015 Carnegie Mellon University. All rights reserved.
+
+   Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are met:
+
+   1. Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+      The contents of this file are deemed to be source code.
+
+   2. Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in
+      the documentation and/or other materials provided with the
+      distribution.
+
+   This work was supported in part by funding from the Defense Advanced
+   Research Projects Agency, the Office of Naval Research and the National
+   Science Foundation of the United States of America, and by member
+   companies of the Carnegie Mellon Sphinx Speech Consortium. We acknowledge
+   the contributions of many volunteers to the expansion and improvement of
+   this dictionary.
+
+   THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY ``AS IS'' AND
+   ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+   THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+   PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL CARNEGIE MELLON UNIVERSITY
+   NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+   SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+   LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+   DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+   THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+   (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+   OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+3. 상표
+   TOEIC 은 ETS(Educational Testing Service)의 등록 상표입니다. 이 페이지는 ETS 와 관계가 없고,
+   ETS 의 승인이나 감수를 받지 않았습니다. 점수대(550–600, 700–750, 850 이상) 표시는 난이도의 대략적인 기준입니다.
